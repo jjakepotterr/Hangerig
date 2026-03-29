@@ -1,0 +1,116 @@
+.app-shell {
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.card {
+  width: min(860px, 100%);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  box-sizing: border-box;
+  background: var(--code-bg);
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.subtitle {
+  color: var(--text);
+}
+
+.new-game-button,
+.letter-button {
+  border: 1px solid var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--text-h);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.new-game-button {
+  padding: 10px 14px;
+}
+
+.hangman-art {
+  margin: 8px 0 16px;
+  text-align: left;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 12px;
+  background: var(--bg);
+  white-space: pre-wrap;
+}
+
+.word-display {
+  font-size: 1.7rem;
+  letter-spacing: 0.12em;
+  margin: 10px 0;
+  color: var(--text-h);
+}
+
+.status-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.message-text {
+  margin: 10px 0;
+}
+
+.result-text {
+  font-weight: 700;
+  margin: 6px 0 12px;
+}
+
+.keyboard {
+  display: grid;
+  grid-template-columns: repeat(13, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.letter-button {
+  padding: 9px 0;
+  font-weight: 600;
+}
+
+.letter-button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.error-text {
+  color: #b91c1c;
+  font-weight: 600;
+}
+
+.game-id {
+  margin-top: 16px;
+  font-size: 0.85rem;
+  opacity: 0.75;
+}
+
+@media (max-width: 1024px) {
+  .header-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .keyboard {
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+  }
+}
+}
